@@ -2222,11 +2222,22 @@
             window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
         }
 
-        function checkoutWhatsApp() {
+       function checkoutWhatsApp() {
             if (!validateCheckoutForm()) return;
             lastOrderMessage = buildOrderMessage();
             openWhatsAppUrl(lastOrderMessage);
+
+            // Reset troli secara automatik selepas WhatsApp dibuka
+            clearTimeout(confirmClearTimer);
+            confirmClearCart = false;
+            cart = [];
+            saveCart();
+            updateCartUI(false);
+            renderProducts();
+
+            // Kekalkan skrin 'sent' supaya user masih boleh Salin Mesej / Buka Semula WhatsApp
             setCartStep('sent');
+        
         }
 
         function copyCurrentOrderDraft() {
