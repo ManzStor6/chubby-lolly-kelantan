@@ -70,6 +70,15 @@
         .badge-pop {
             animation: badge-pop 0.32s cubic-bezier(0.34, 1.56, 0.64, 1);
         }
+        /* Hide number input arrows for cleaner qty inputs */
+        .no-spinner::-webkit-outer-spin-button,
+        .no-spinner::-webkit-inner-spin-button {
+            -webkit-appearance: none;
+            margin: 0;
+        }
+        .no-spinner {
+            -moz-appearance: textfield;
+        }
         /* Smooth FAQ Accordion */
         .faq-panel {
             display: grid;
@@ -132,10 +141,9 @@
                     <span class="hidden sm:block text-[10px] font-bold tracking-[0.18em] text-stone-500 uppercase leading-tight">Kelantan<br><span class="text-leaf font-extrabold tracking-[0.12em]">Pasir Puteh</span></span>
                 </a>
 
-                <!-- Desktop Navigation (Clean & Focused) -->
+                <!-- Desktop Navigation -->
                 <nav id="desktop-nav" class="hidden md:flex items-center gap-1 font-semibold text-sm text-stone-600" aria-label="Navigasi Utama">
                     <a href="#perisa" data-nav="perisa" class="nav-link px-3.5 py-2 rounded-full hover:text-ink hover:bg-stone-100 transition-colors">Menu Perisa</a>
-                    <a href="#best-seller" data-nav="best-seller" class="nav-link px-3.5 py-2 rounded-full hover:text-ink hover:bg-stone-100 transition-colors">Best Seller</a>
                     <a href="#lokasi" data-nav="lokasi" class="nav-link px-3.5 py-2 rounded-full hover:text-ink hover:bg-stone-100 transition-colors">Lokasi</a>
                     <a href="#delivery" data-nav="delivery" class="nav-link px-3.5 py-2 rounded-full hover:text-ink hover:bg-stone-100 transition-colors">Delivery</a>
                     <a href="#galeri" data-nav="galeri" class="nav-link px-3.5 py-2 rounded-full hover:text-ink hover:bg-stone-100 transition-colors">Galeri</a>
@@ -165,7 +173,6 @@
             <!-- Mobile Dropdown Menu -->
             <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-stone-100 px-5 py-4 space-y-1 shadow-xl">
                 <a href="#perisa" data-nav="perisa" class="mobile-nav-link flex items-center justify-between font-semibold text-stone-800 hover:bg-cream px-3.5 py-3 rounded-xl transition-colors"><span>Menu Perisa (18)</span><i class="fa-solid fa-chevron-right text-xs text-stone-400" aria-hidden="true"></i></a>
-                <a href="#best-seller" data-nav="best-seller" class="mobile-nav-link flex items-center justify-between font-semibold text-stone-800 hover:bg-cream px-3.5 py-3 rounded-xl transition-colors"><span>Best Seller</span><i class="fa-solid fa-chevron-right text-xs text-stone-400" aria-hidden="true"></i></a>
                 <a href="#lokasi" data-nav="lokasi" class="mobile-nav-link flex items-center justify-between font-semibold text-stone-800 hover:bg-cream px-3.5 py-3 rounded-xl transition-colors"><span>Lokasi &amp; Waktu Operasi</span><i class="fa-solid fa-chevron-right text-xs text-stone-400" aria-hidden="true"></i></a>
                 <a href="#delivery" data-nav="delivery" class="mobile-nav-link flex items-center justify-between font-semibold text-stone-800 hover:bg-cream px-3.5 py-3 rounded-xl transition-colors"><span>Delivery Kelantan &amp; Besut</span><i class="fa-solid fa-chevron-right text-xs text-stone-400" aria-hidden="true"></i></a>
                 <a href="#galeri" data-nav="galeri" class="mobile-nav-link flex items-center justify-between font-semibold text-stone-800 hover:bg-cream px-3.5 py-3 rounded-xl transition-colors"><span>Galeri Foto</span><i class="fa-solid fa-chevron-right text-xs text-stone-400" aria-hidden="true"></i></a>
@@ -179,7 +186,7 @@
         </header>
     </div>
 
-    <!-- 1. HERO SECTION (Clean Editorial F&B Layout) -->
+    <!-- 1. HERO SECTION (Best Seller kekal di atas sahaja) -->
     <section class="relative overflow-hidden pt-10 pb-12 md:pt-14 md:pb-16 bg-cream">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
@@ -188,7 +195,7 @@
                     <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2">
                         <span id="hero-status-badge" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full font-semibold text-xs bg-white text-emerald-800 border border-stone-200 shadow-sm">
                             <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                            <span>10 pg – 10 mlm</span>
+                            <span>8 pg – 10 mlm</span>
                         </span>
                         <a href="#lokasi" class="inline-flex items-center gap-1.5 bg-white hover:bg-stone-50 text-stone-600 px-3.5 py-1.5 rounded-full font-semibold text-xs border border-stone-200 shadow-sm transition-colors">
                             <i class="fa-solid fa-location-dot text-gold" aria-hidden="true"></i> Kg. Guntong, Pasir Puteh
@@ -286,7 +293,7 @@
                     <div class="w-10 h-10 rounded-full bg-creamDark text-ink font-heading font-extrabold text-sm flex items-center justify-center shrink-0">2</div>
                     <div>
                         <h3 class="font-heading font-bold text-sm text-ink">Isi Pickup / Delivery</h3>
-                        <p class="text-xs text-stone-500">Boleh pin GPS rumah untuk delivery</p>
+                        <p class="text-xs text-stone-500">Boleh pilih Cooler Box &amp; pin GPS</p>
                     </div>
                 </div>
                 <div class="flex items-center gap-3.5">
@@ -300,14 +307,14 @@
         </div>
     </section>
 
-    <!-- 3. MENU PERISA (Main Storefront — Immediately Accessible!) -->
+    <!-- 3. MENU PERISA -->
     <section id="perisa" class="py-14 md:py-20 bg-cream">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
                 <div>
                     <span class="text-xs font-bold tracking-[0.16em] uppercase text-leaf">Menu Lengkap</span>
                     <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-ink mt-1 tracking-tight">Pilih Perisa</h2>
-                    <p class="text-stone-600 text-sm sm:text-base mt-1">Tekan <strong>+ Tambah</strong> untuk masuk ke troli, atau klik gambar untuk pilih kuantiti pukal.</p>
+                    <p class="text-stone-600 text-sm sm:text-base mt-1">Tekan <strong>+ Tambah</strong>, taip terus jumlah batang pada kotak kuantiti, atau klik gambar untuk tempahan pukal.</p>
                 </div>
                 <div class="text-xs font-semibold text-stone-500 bg-white border border-stone-200 px-3.5 py-2 rounded-full self-start md:self-auto" id="results-count">
                     Menunjukkan 18 perisa
@@ -377,49 +384,14 @@
         </div>
     </section>
 
-    <!-- 4. BEST SELLER SPOTLIGHT -->
-    <section id="best-seller" class="py-14 md:py-16 bg-leaf text-white relative overflow-hidden">
-        <div class="absolute inset-0 opacity-[0.06] bg-[radial-gradient(#ffffff_1px,transparent_1px)] [background-size:20px_20px]"></div>
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-                <div class="lg:col-span-5">
-                    <div class="rounded-3xl overflow-hidden shadow-2xl border border-white/15 bg-white/5 p-2.5 cursor-pointer group" onclick="openProductModal(1)">
-                        <img src="images/musang king.jpg" alt="Aiskrim Musang King Chubby Lolly - Best Seller" class="w-full aspect-[4/3] lg:aspect-square object-cover rounded-2xl group-hover:scale-[1.02] transition-transform duration-500" onerror="this.onerror=null;this.src='images/coki.jpg';">
-                    </div>
-                </div>
-                <div class="lg:col-span-7 space-y-5 text-center lg:text-left">
-                    <span class="inline-flex items-center gap-1.5 bg-amber-400 text-ink font-extrabold px-3.5 py-1 rounded-full text-xs uppercase tracking-wider">
-                        <i class="fa-solid fa-crown" aria-hidden="true"></i> Best Seller #1
-                    </span>
-                    <h2 class="font-heading text-3xl sm:text-5xl font-extrabold text-white tracking-tight leading-tight">Aiskrim Musang King</h2>
-                    <p class="text-emerald-100 text-base sm:text-lg leading-relaxed max-w-xl mx-auto lg:mx-0">
-                        "Dibuat menggunakan durian Musang King sebenar." Rasa isi durian yang lemak manis, pekat dan asli di setiap gigitan.
-                    </p>
-                    <div class="flex flex-wrap items-baseline justify-center lg:justify-start gap-2">
-                        <span class="font-heading text-3xl sm:text-4xl font-extrabold text-amber-300">RM1.50</span>
-                        <span class="text-sm text-emerald-200">/ batang</span>
-                    </div>
-                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3 pt-1">
-                        <button type="button" onclick="addMusangKingToCart()" class="w-full sm:w-auto bg-amber-400 hover:bg-amber-300 active:scale-[0.98] text-ink font-extrabold text-sm sm:text-base px-8 py-4 rounded-full shadow-lg flex items-center justify-center gap-2 transition-all">
-                            <i class="fa-solid fa-cart-plus" aria-hidden="true"></i> Tambah ke Troli
-                        </button>
-                        <button type="button" onclick="openProductModal(1)" class="w-full sm:w-auto bg-white/10 hover:bg-white/20 active:scale-[0.98] text-white border border-white/25 font-bold text-sm sm:text-base px-7 py-4 rounded-full flex items-center justify-center gap-2 transition-all">
-                            Pilih Kuantiti
-                        </button>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 5. EVENT / KENDURI ORDER SECTION -->
-    <section class="py-12 md:py-14 bg-ink text-white border-b border-stone-800">
+    <!-- 4. EVENT / KENDURI ORDER SECTION -->
+    <section class="py-12 md:py-14 bg-ink text-white border-y border-stone-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
                 <div class="space-y-2 max-w-2xl">
                     <span class="text-xs font-bold tracking-[0.16em] uppercase text-amber-400">Tempahan Pukal • Kenduri &amp; Event</span>
                     <h2 class="font-heading text-2xl sm:text-3xl font-extrabold text-white">Perlukan banyak batang untuk majlis anda?</h2>
-                    <p class="text-stone-300 text-sm sm:text-base">Sesuai untuk kenduri kahwin, majlis hari jadi, jamuan sekolah atau sebarang event. Pilih 50, 100, 200 atau 500+ batang dengan mudah.</p>
+                    <p class="text-stone-300 text-sm sm:text-base">Sesuai untuk kenduri kahwin, majlis hari jadi, jamuan sekolah atau sebarang event. Pilih atau taip jumlah batang sendiri dengan mudah.</p>
                 </div>
                 <button type="button" onclick="openEventModal()" class="shrink-0 bg-amber-400 hover:bg-amber-300 active:scale-[0.98] text-ink font-extrabold text-sm sm:text-base px-7 py-4 rounded-full shadow-lg transition-all inline-flex items-center gap-2.5">
                     <i class="fa-solid fa-gift" aria-hidden="true"></i> Tempahan Event
@@ -428,7 +400,7 @@
         </div>
     </section>
 
-    <!-- 6. LOCATION + EXACT FIXED MAP + HOURS + PAYMENT -->
+    <!-- 5. LOCATION + EXACT FIXED MAP + HOURS + PAYMENT -->
     <section id="lokasi" class="py-16 md:py-20 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="max-w-2xl mb-10">
@@ -475,7 +447,7 @@
                             <div class="flex-1 text-sm">
                                 <div class="flex flex-wrap justify-between items-center gap-1">
                                     <span class="font-bold text-ink">Isnin – Ahad</span>
-                                    <span class="font-bold text-leaf">10:00 pagi – 10:00 malam</span>
+                                    <span class="font-bold text-leaf">8:00 pagi – 10:00 malam</span>
                                 </div>
                                 <p class="text-xs text-stone-500 mt-0.5">* Waktu tertakluk kepada perubahan semasa cuti umum atau cuaca buruk.</p>
                             </div>
@@ -525,7 +497,7 @@
         </div>
     </section>
 
-    <!-- 7. DELIVERY SECTION -->
+    <!-- 6. DELIVERY SECTION -->
     <section id="delivery" class="py-16 bg-cream border-t border-stone-200/80">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
             <div>
@@ -554,7 +526,7 @@
         </div>
     </section>
 
-    <!-- 8. ULASAN PELANGGAN -->
+    <!-- 7. ULASAN PELANGGAN -->
     <section id="ulasan" class="py-16 bg-white border-t border-stone-200/80">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
@@ -621,7 +593,7 @@
         </div>
     </section>
 
-    <!-- 9. GALLERY -->
+    <!-- 8. GALLERY -->
     <section id="galeri" class="py-16 md:py-20 bg-cream border-t border-stone-200/80">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
@@ -644,7 +616,7 @@
         </div>
     </section>
 
-    <!-- 10. FAQ -->
+    <!-- 9. FAQ -->
     <section id="faq" class="py-16 md:py-20 bg-white border-t border-stone-200/80">
         <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-10">
@@ -726,7 +698,7 @@
         </div>
     </section>
 
-    <!-- Footer (Social media links preserved untouched) -->
+    <!-- Footer -->
     <footer class="bg-ink text-stone-400 py-14 border-t border-stone-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-10 mb-10">
             <div class="space-y-4">
@@ -734,12 +706,11 @@
                     <img src="images/logo rasmi.png" alt="Logo Rasmi Chubby Lolly Kelantan" class="h-12 w-auto object-contain">
                 </div>
                 <p class="text-sm italic text-stone-300">"Sejuk-sejuk manis, sekali rasa mesti nak lagi!"</p>
-                <!-- Social Media (preserved untouched) -->
                 <div class="flex gap-2.5 pt-1">
-                    <a href="#" class="w-9 h-9 rounded-full bg-stone-800 hover:bg-white hover:text-ink flex items-center justify-center text-white transition-colors" aria-label="Instagram">
+                    <a href="#galeri" class="w-9 h-9 rounded-full bg-stone-800 hover:bg-white hover:text-ink flex items-center justify-center text-white transition-colors" aria-label="Galeri Instagram">
                         <i class="fa-brands fa-instagram"></i>
                     </a>
-                    <a href="#" class="w-9 h-9 rounded-full bg-stone-800 hover:bg-white hover:text-ink flex items-center justify-center text-white transition-colors" aria-label="Facebook">
+                    <a href="#lokasi" class="w-9 h-9 rounded-full bg-stone-800 hover:bg-white hover:text-ink flex items-center justify-center text-white transition-colors" aria-label="Halaman Facebook">
                         <i class="fa-brands fa-facebook-f"></i>
                     </a>
                     <a href="https://wa.me/601154173760" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full bg-stone-800 hover:bg-wa flex items-center justify-center text-white transition-colors" aria-label="WhatsApp">
@@ -751,7 +722,7 @@
                 <h4 class="font-heading font-bold text-white text-base mb-2">Lokasi &amp; Hubungi</h4>
                 <p class="text-sm flex items-start gap-2.5"><i class="fa-solid fa-location-dot text-amber-400 mt-1 shrink-0" aria-hidden="true"></i> <span>Pasar Jumaat Pendekar Kampung Guntong, Jalan Kampung Guntong, Wakaf Lanas, 16800 Pasir Puteh, Kelantan</span></p>
                 <p class="text-sm flex items-center gap-2.5"><i class="fa-brands fa-whatsapp text-emerald-400 shrink-0" aria-hidden="true"></i> 011-54173760</p>
-                <p class="text-sm flex items-center gap-2.5"><i class="fa-solid fa-clock text-stone-400 shrink-0" aria-hidden="true"></i> 10:00 pagi – 10:00 malam</p>
+                <p class="text-sm flex items-center gap-2.5"><i class="fa-solid fa-clock text-stone-400 shrink-0" aria-hidden="true"></i> 8:00 pagi – 10:00 malam</p>
             </div>
             <div class="space-y-3">
                 <h4 class="font-heading font-bold text-white text-base mb-2">Pautan Pantas</h4>
@@ -892,9 +863,21 @@
                 </div>
 
                 <div class="flex items-center gap-3 pt-4 border-t border-stone-100">
-                    <div class="flex items-center gap-1.5 bg-cream p-1.5 rounded-full border border-stone-200 shrink-0">
+                    <div class="flex items-center gap-1 bg-cream p-1.5 rounded-full border border-stone-200 shrink-0">
                         <button type="button" onclick="adjustModalQty(-1)" aria-label="Kurangkan kuantiti" class="w-8 h-8 rounded-full bg-white hover:bg-stone-100 text-ink font-bold shadow-sm transition-colors">−</button>
-                        <span id="modal-qty" class="font-bold text-ink w-7 text-center text-sm">1</span>
+                        <label for="modal-qty-input" class="sr-only">Jumlah batang</label>
+                        <input
+                            type="number"
+                            id="modal-qty-input"
+                            min="1"
+                            max="9999"
+                            inputmode="numeric"
+                            value="1"
+                            onfocus="this.select()"
+                            oninput="handleModalQtyInput(this.value)"
+                            onblur="finalizeModalQtyInput()"
+                            class="no-spinner w-14 text-center bg-transparent font-extrabold text-ink text-sm focus:outline-none focus:bg-white rounded-lg py-1"
+                        >
                         <button type="button" onclick="adjustModalQty(1)" aria-label="Tambahkan kuantiti" class="w-8 h-8 rounded-full bg-white hover:bg-stone-100 text-ink font-bold shadow-sm transition-colors">+</button>
                     </div>
                     <button type="button" id="modal-add-btn" onclick="addProductFromModal()" class="flex-1 bg-ink hover:bg-inkSoft active:scale-[0.98] text-white font-bold px-4 py-3.5 rounded-full shadow-md transition-all text-sm">
@@ -920,11 +903,15 @@
             <div class="p-5 sm:p-6 space-y-5 overflow-y-auto flex-1">
                 <div>
                     <label class="block text-xs font-bold text-stone-600 uppercase mb-2">Anggaran Jumlah Batang</label>
-                    <div class="grid grid-cols-4 gap-2">
+                    <div class="grid grid-cols-4 gap-2 mb-2.5">
                         <button type="button" data-event-qty="50" onclick="selectEventQty('50')" class="event-qty-btn py-3 rounded-xl font-bold text-sm border transition-all active:scale-95">50</button>
                         <button type="button" data-event-qty="100" onclick="selectEventQty('100')" class="event-qty-btn py-3 rounded-xl font-bold text-sm border transition-all active:scale-95">100</button>
                         <button type="button" data-event-qty="200" onclick="selectEventQty('200')" class="event-qty-btn py-3 rounded-xl font-bold text-sm border transition-all active:scale-95">200</button>
                         <button type="button" data-event-qty="500+" onclick="selectEventQty('500+')" class="event-qty-btn py-3 rounded-xl font-bold text-sm border transition-all active:scale-95">500+</button>
+                    </div>
+                    <div class="flex items-center gap-2.5">
+                        <label for="event-custom-qty" class="text-xs font-bold text-stone-600 shrink-0">Atau taip sendiri:</label>
+                        <input type="number" id="event-custom-qty" min="1" max="50000" inputmode="numeric" oninput="handleEventCustomQty(this.value)" placeholder="Contoh: 350 batang" class="no-spinner flex-1 px-3.5 py-2.5 rounded-xl bg-cream/60 border border-stone-200 text-sm font-semibold focus:bg-white focus:outline-none focus:ring-2 focus:ring-amber-400">
                     </div>
                 </div>
 
@@ -982,6 +969,7 @@
                 <div>
                     <label for="event-date" class="block text-xs font-bold text-stone-700 mb-1">Tarikh Majlis (Pilihan)</label>
                     <input type="date" id="event-date" class="w-full px-4 py-3 rounded-xl bg-cream/60 border border-stone-200 text-sm focus:bg-white focus:outline-none focus:ring-2 focus:ring-amber-400">
+                    <p class="text-[11px] text-stone-500 mt-1">* Disarankan tempah lebih awal supaya stok &amp; cooler box sempat disediakan.</p>
                 </div>
 
                 <div class="flex flex-col sm:flex-row gap-2.5 pt-1">
@@ -1027,7 +1015,6 @@
 
     <!-- JAVASCRIPT LOGIC -->
     <script>
-        // Exact 18 Products (names, categories, prices, descriptions, images preserved exactly)
         const products = [
             { id: 1, name: "Musang King", price: 1.50, category: "Special", desc: "Dibuat menggunakan durian Musang King sebenar.", image: "images/musang king.jpg", isBestSeller: true },
             { id: 2, name: "Coki", price: 1.00, category: "Coklat", desc: "Rasa coklat manis berkrim kesukaan ramai.", image: "images/coki.jpg" },
@@ -1085,17 +1072,27 @@
         const CART_STORAGE_KEY = 'chubby_kelantan_cart';
         const CUSTOMER_STORAGE_KEY = 'chubby_kelantan_customer';
 
+        const COOLER_BOX_OPTIONS = {
+            none: { label: 'Tiada Cooler Box', desc: 'Plastik biasa', price: 0 },
+            min: { label: 'Small Box', desc: 'Muat sehingga 100 batang', price: 10 },
+            max: { label: 'Big Box', desc: 'Muat sehingga 200 batang', price: 15 }
+        };
+
         let cart = safeParseJSON(localStorage.getItem(CART_STORAGE_KEY), []);
         let customerState = Object.assign({
             name: '',
             phone: '',
             orderType: 'Pickup',
-            kawasan: '',
             alamat: '',
             locationPin: null,
+            coolerBox: 'none',
             payment: 'Tunai',
             note: ''
         }, safeParseJSON(localStorage.getItem(CUSTOMER_STORAGE_KEY), {}));
+
+        if (!COOLER_BOX_OPTIONS[customerState.coolerBox]) {
+            customerState.coolerBox = 'none';
+        }
 
         let currentCategory = 'Semua';
         let currentSort = 'default';
@@ -1108,10 +1105,15 @@
         let lastOrderMessage = '';
 
         let selectedEventQtyValue = '50';
+        let isCustomEventQty = false;
         let showAllGallery = false;
         let currentLightboxIndex = 0;
         let toastTimer = null;
         let touchStartX = 0;
+
+        function getCoolerBoxPrice() {
+            return COOLER_BOX_OPTIONS[customerState.coolerBox]?.price ?? 0;
+        }
 
         function safeParseJSON(raw, fallback) {
             try {
@@ -1129,6 +1131,12 @@
                 .replace(/>/g, '&gt;')
                 .replace(/"/g, '&quot;')
                 .replace(/'/g, '&#39;');
+        }
+
+        function sanitizeQty(raw) {
+            const digits = String(raw ?? '').replace(/\D/g, '');
+            const num = parseInt(digits, 10);
+            return Number.isFinite(num) ? Math.min(num, 99999) : null;
         }
 
         function saveCustomerState() {
@@ -1174,7 +1182,7 @@
             const utcMs = now.getTime() + now.getTimezoneOffset() * 60000;
             const myt = new Date(utcMs + 8 * 3600000);
             const hour = myt.getHours();
-            const isOpen = hour >= 10 && hour < 22;
+            const isOpen = hour >= 8 && hour < 22;
 
             const heroBadge = document.getElementById('hero-status-badge');
             const lokasiBadge = document.getElementById('lokasi-status-badge');
@@ -1184,8 +1192,8 @@
                     ? "inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full font-semibold text-xs bg-white text-emerald-800 border border-emerald-200 shadow-sm"
                     : "inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full font-semibold text-xs bg-white text-amber-800 border border-amber-200 shadow-sm";
                 heroBadge.innerHTML = isOpen
-                    ? `<span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span><span>Buka Sekarang • 10 pg – 10 mlm</span>`
-                    : `<span class="w-2 h-2 rounded-full bg-amber-500"></span><span>Tutup • Buka jam 10 pagi</span>`;
+                    ? `<span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span><span>Buka Sekarang • 8 pg – 10 mlm</span>`
+                    : `<span class="w-2 h-2 rounded-full bg-amber-500"></span><span>Tutup • Buka jam 8 pagi</span>`;
             }
 
             if (lokasiBadge) {
@@ -1230,7 +1238,7 @@
         function setupScrollFeatures() {
             const wrapper = document.getElementById('top-bar-wrapper');
             const backToTop = document.getElementById('back-to-top');
-            const sectionIds = ['perisa', 'best-seller', 'lokasi', 'delivery', 'galeri', 'faq'];
+            const sectionIds = ['perisa', 'lokasi', 'delivery', 'galeri', 'faq'];
             const navLinks = document.querySelectorAll('.nav-link');
 
             window.addEventListener('scroll', () => {
@@ -1378,7 +1386,19 @@
                             ${inCart ? `
                                 <div class="flex items-center bg-cream border border-stone-300 p-0.5 rounded-full text-xs font-bold gap-0.5">
                                     <button type="button" onclick="updateCartItemQty(${p.id}, -1)" aria-label="Kurangkan ${escapeHTML(p.name)}" class="w-7 h-7 rounded-full bg-white text-ink hover:bg-stone-100 font-bold flex items-center justify-center active:scale-90 transition-all shadow-sm">−</button>
-                                    <span class="text-ink min-w-[20px] text-center">${inCart.qty}</span>
+                                    <label for="card-qty-${p.id}" class="sr-only">Kuantiti ${escapeHTML(p.name)}</label>
+                                    <input
+                                        id="card-qty-${p.id}"
+                                        type="number"
+                                        min="0"
+                                        max="99999"
+                                        inputmode="numeric"
+                                        value="${inCart.qty}"
+                                        onfocus="this.select()"
+                                        onkeydown="if(event.key==='Enter') this.blur()"
+                                        onblur="setCartItemQty(${p.id}, this.value, true)"
+                                        class="no-spinner w-10 text-center bg-transparent text-ink font-extrabold focus:outline-none focus:bg-white rounded-md py-0.5"
+                                    >
                                     <button type="button" onclick="updateCartItemQty(${p.id}, 1)" aria-label="Tambah ${escapeHTML(p.name)}" class="w-7 h-7 rounded-full bg-ink text-white hover:bg-inkSoft font-bold flex items-center justify-center active:scale-90 transition-all">+</button>
                                 </div>
                             ` : `
@@ -1414,7 +1434,7 @@
                 inCartBadge.classList.add('hidden');
             }
 
-            syncProductModalQtyUI();
+            syncProductModalQtyUI(true);
             document.getElementById('product-modal').classList.remove('hidden');
             syncBodyScrollLock();
         }
@@ -1424,8 +1444,12 @@
             syncBodyScrollLock();
         }
 
-        function syncProductModalQtyUI() {
-            document.getElementById('modal-qty').innerText = modalQty;
+        function syncProductModalQtyUI(syncInput = true) {
+            const inputEl = document.getElementById('modal-qty-input');
+            if (syncInput && inputEl) {
+                inputEl.value = String(modalQty);
+            }
+
             document.querySelectorAll('.preset-q-btn').forEach(btn => {
                 const isActive = Number(btn.dataset.qty) === modalQty;
                 btn.className = `preset-q-btn py-2.5 rounded-xl text-xs font-bold border transition-all active:scale-95 ${
@@ -1441,18 +1465,38 @@
             }
         }
 
+        function handleModalQtyInput(raw) {
+            const parsed = sanitizeQty(raw);
+            if (parsed === null || parsed < 1) {
+                if (currentModalProduct) {
+                    document.getElementById('modal-add-btn').innerText = `Tambah • RM0.00`;
+                }
+                return;
+            }
+            modalQty = parsed;
+            syncProductModalQtyUI(false);
+        }
+
+        function finalizeModalQtyInput() {
+            const inputEl = document.getElementById('modal-qty-input');
+            const parsed = sanitizeQty(inputEl?.value);
+            modalQty = parsed && parsed >= 1 ? parsed : 1;
+            syncProductModalQtyUI(true);
+        }
+
         function adjustModalQty(val) {
             modalQty = Math.max(1, modalQty + val);
-            syncProductModalQtyUI();
+            syncProductModalQtyUI(true);
         }
 
         function setModalQty(q) {
-            modalQty = q;
-            syncProductModalQtyUI();
+            modalQty = Math.max(1, q);
+            syncProductModalQtyUI(true);
         }
 
         function addProductFromModal() {
             if (!currentModalProduct) return;
+            finalizeModalQtyInput();
             addToCart(currentModalProduct.id, modalQty);
             closeProductModal();
         }
@@ -1468,12 +1512,13 @@
         function addToCart(id, qty) {
             const product = products.find(p => p.id === id);
             if (!product) return;
+            const safeQty = Math.max(1, sanitizeQty(qty) ?? 1);
 
             const existing = cart.find(item => item.id === id);
             if (existing) {
-                existing.qty += qty;
+                existing.qty += safeQty;
             } else {
-                cart.push({ id: product.id, name: product.name, price: product.price, image: product.image, qty: qty });
+                cart.push({ id: product.id, name: product.name, price: product.price, image: product.image, qty: safeQty });
             }
 
             if (cartStep === 'sent') cartStep = 'items';
@@ -1481,7 +1526,30 @@
             saveCart();
             updateCartUI(true);
             renderProducts();
-            showToast(`${product.name} (×${qty}) ditambah ke troli`, 'success');
+            showToast(`${product.name} (×${safeQty}) ditambah ke troli`, 'success');
+        }
+
+        function setCartItemQty(id, rawQty, syncGrid = false) {
+            const item = cart.find(i => i.id === id);
+            if (!item) return;
+
+            const parsed = sanitizeQty(rawQty);
+            if (parsed === null) {
+                if (syncGrid) renderProducts();
+                else renderCartModalContent();
+                return;
+            }
+
+            if (parsed <= 0) {
+                removeCartItem(id);
+                return;
+            }
+
+            if (item.qty === parsed) return;
+            item.qty = parsed;
+            saveCart();
+            updateCartUI(false);
+            if (syncGrid) renderProducts();
         }
 
         function updateCartItemQty(id, change) {
@@ -1637,6 +1705,12 @@
             }
         }
 
+        function onCoolerBoxChange(value) {
+            customerState.coolerBox = COOLER_BOX_OPTIONS[value] ? value : 'none';
+            saveCustomerState();
+            renderCartModalContent();
+        }
+
         function renderCartModalContent() {
             const body = document.getElementById('cart-modal-body');
             const footer = document.getElementById('cart-modal-footer');
@@ -1738,7 +1812,19 @@
                                 <div class="flex items-center gap-2 shrink-0">
                                     <div class="flex items-center bg-white border border-stone-200 p-0.5 rounded-full text-xs font-bold gap-0.5">
                                         <button type="button" onclick="updateCartItemQty(${item.id}, -1)" aria-label="Kurangkan ${escapeHTML(item.name)}" class="w-6 h-6 rounded-full hover:bg-stone-100 text-ink flex items-center justify-center">−</button>
-                                        <span class="min-w-[18px] text-center">${item.qty}</span>
+                                        <label for="cart-qty-${item.id}" class="sr-only">Kuantiti ${escapeHTML(item.name)}</label>
+                                        <input
+                                            id="cart-qty-${item.id}"
+                                            type="number"
+                                            min="0"
+                                            max="99999"
+                                            inputmode="numeric"
+                                            value="${item.qty}"
+                                            onfocus="this.select()"
+                                            onkeydown="if(event.key==='Enter') this.blur()"
+                                            onblur="setCartItemQty(${item.id}, this.value, true)"
+                                            class="no-spinner w-11 text-center bg-transparent text-ink font-extrabold focus:outline-none focus:bg-cream rounded-md py-0.5"
+                                        >
                                         <button type="button" onclick="updateCartItemQty(${item.id}, 1)" aria-label="Tambah ${escapeHTML(item.name)}" class="w-6 h-6 rounded-full hover:bg-stone-100 text-ink flex items-center justify-center">+</button>
                                     </div>
                                     <button type="button" onclick="removeCartItem(${item.id})" aria-label="Buang ${escapeHTML(item.name)}" class="w-7 h-7 rounded-full text-stone-400 hover:text-red-600 hover:bg-red-50 flex items-center justify-center transition-colors">
@@ -1785,6 +1871,8 @@
             tabCheckout.className = "py-2 rounded-xl bg-ink text-white transition-all shadow-sm";
 
             const isDelivery = customerState.orderType === 'Delivery';
+            const coolerPrice = getCoolerBoxPrice();
+            const grandTotal = totalPrice + coolerPrice;
 
             body.innerHTML = `
                 <div class="bg-cream border border-stone-200 rounded-2xl p-3 flex items-center justify-between text-xs">
@@ -1809,12 +1897,12 @@
 
                     <div id="pickup-info" class="bg-cream border border-stone-200 p-3.5 rounded-2xl text-xs text-stone-700 ${isDelivery ? 'hidden' : ''}">
                         <p class="font-bold text-ink"><i class="fa-solid fa-location-dot text-leaf mr-1" aria-hidden="true"></i> Pickup di gerai:</p>
-                        <p class="mt-0.5">${STALL_LOCATION_TEXT} (10 pg – 10 mlm)</p>
+                        <p class="mt-0.5">${STALL_LOCATION_TEXT} (8 pg – 10 mlm)</p>
                     </div>
 
                     <div id="delivery-info" class="bg-emerald-50 border border-emerald-200 p-3.5 rounded-2xl text-xs text-emerald-900 ${isDelivery ? '' : 'hidden'}">
                         <p class="font-bold"><i class="fa-solid fa-truck mr-1" aria-hidden="true"></i> Delivery tersedia:</p>
-                        <p class="mt-0.5">Kelantan &amp; Besut (kos penghantaran bergantung kepada kawasan).</p>
+                        <p class="mt-0.5">Kelantan &amp; Besut (kos penghantaran bergantung kepada lokasi).</p>
                     </div>
 
                     <div class="space-y-3">
@@ -1827,11 +1915,6 @@
                             <label for="customer-phone" class="block text-xs font-bold text-stone-700 mb-1">No. Telefon *</label>
                             <input type="tel" id="customer-phone" value="${escapeHTML(customerState.phone)}" oninput="updateCustomerField('phone', this.value)" placeholder="Contoh: 012-3456789" class="w-full px-4 py-3 rounded-xl bg-cream/60 border border-stone-200 text-sm focus:bg-white focus:outline-none focus:ring-2 focus:ring-ink/15 focus:border-ink">
                             <p id="err-customer-phone" class="hidden text-xs text-red-600 font-semibold mt-1"></p>
-                        </div>
-                        <div id="field-kawasan" class="${isDelivery ? '' : 'hidden'}">
-                            <label for="customer-kawasan" class="block text-xs font-bold text-stone-700 mb-1">Kawasan *</label>
-                            <input type="text" id="customer-kawasan" value="${escapeHTML(customerState.kawasan)}" oninput="updateCustomerField('kawasan', this.value)" placeholder="Contoh: Pasir Puteh / Kota Bharu / Besut" class="w-full px-4 py-3 rounded-xl bg-cream/60 border border-stone-200 text-sm focus:bg-white focus:outline-none focus:ring-2 focus:ring-ink/15 focus:border-ink">
-                            <p id="err-customer-kawasan" class="hidden text-xs text-red-600 font-semibold mt-1"></p>
                         </div>
                         <div id="field-alamat" class="${isDelivery ? '' : 'hidden'}">
                             <label for="customer-alamat" class="block text-xs font-bold text-stone-700 mb-1">Alamat Penuh *</label>
@@ -1857,6 +1940,40 @@
                         </div>
                     </div>
 
+                    <!-- Cooler Box Selection (Pickup & Delivery) -->
+                    <div>
+                        <label class="block text-xs font-bold text-stone-600 uppercase mb-2">Cooler Box (Pilihan)</label>
+                        <div class="grid grid-cols-1 gap-2">
+                            <label class="option-card flex items-center justify-between gap-2 px-3 py-2.5 rounded-xl border border-stone-200 bg-white cursor-pointer text-xs font-bold transition-all">
+                                <span class="flex items-center gap-2">
+                                    <input type="radio" name="cooler_box" value="none" ${customerState.coolerBox === 'none' ? 'checked' : ''} onchange="onCoolerBoxChange(this.value)" class="accent-zinc-900">
+                                    <span>Tiada Cooler Box</span>
+                                </span>
+                                <span class="text-stone-500 font-semibold">RM0.00</span>
+                            </label>
+                            <label class="option-card flex items-center justify-between gap-2 px-3 py-2.5 rounded-xl border border-stone-200 bg-white cursor-pointer text-xs font-bold transition-all">
+                                <span class="flex items-center gap-2">
+                                    <input type="radio" name="cooler_box" value="min" ${customerState.coolerBox === 'min' ? 'checked' : ''} onchange="onCoolerBoxChange(this.value)" class="accent-zinc-900">
+                                    <span>
+                                        <span class="block text-ink">Small Box</span>
+                                        <span class="block text-[10px] font-medium text-stone-500">Muat sehingga 100 batang</span>
+                                    </span>
+                                </span>
+                                <span class="text-leaf font-extrabold">RM10.00</span>
+                            </label>
+                            <label class="option-card flex items-center justify-between gap-2 px-3 py-2.5 rounded-xl border border-stone-200 bg-white cursor-pointer text-xs font-bold transition-all">
+                                <span class="flex items-center gap-2">
+                                    <input type="radio" name="cooler_box" value="max" ${customerState.coolerBox === 'max' ? 'checked' : ''} onchange="onCoolerBoxChange(this.value)" class="accent-zinc-900">
+                                    <span>
+                                        <span class="block text-ink">Big Box</span>
+                                        <span class="block text-[10px] font-medium text-stone-500">Muat sehingga 200 batang</span>
+                                    </span>
+                                </span>
+                                <span class="text-leaf font-extrabold">RM15.00</span>
+                            </label>
+                        </div>
+                    </div>
+
                     <div>
                         <label class="block text-xs font-bold text-stone-600 uppercase mb-2">Kaedah Bayaran Pilihan</label>
                         <div class="grid grid-cols-2 gap-2">
@@ -1871,7 +1988,7 @@
 
                     <div>
                         <label for="customer-note" class="block text-xs font-bold text-stone-700 mb-1">Nota Tambahan (Pilihan)</label>
-                        <textarea id="customer-note" rows="2" oninput="updateCustomerField('note', this.value)" placeholder="Contoh: Pickup jam 5 petang / letak dalam cooler box" class="w-full px-4 py-2.5 rounded-xl bg-cream/60 border border-stone-200 text-sm focus:bg-white focus:outline-none focus:ring-2 focus:ring-ink/15 focus:border-ink">${escapeHTML(customerState.note)}</textarea>
+                        <textarea id="customer-note" rows="2" oninput="updateCustomerField('note', this.value)" placeholder="Contoh: Pickup jam 5 petang" class="w-full px-4 py-2.5 rounded-xl bg-cream/60 border border-stone-200 text-sm focus:bg-white focus:outline-none focus:ring-2 focus:ring-ink/15 focus:border-ink">${escapeHTML(customerState.note)}</textarea>
                     </div>
                 </div>
             `;
@@ -1880,7 +1997,16 @@
                 <div class="space-y-1">
                     <div class="flex justify-between items-center text-xs text-stone-600 font-medium">
                         <span id="checkout-footer-qty">Jumlah item: ${totalQty} batang</span>
-                        <span>Jumlah produk: <strong id="checkout-footer-total" class="text-ink text-sm">RM${totalPrice.toFixed(2)}</strong></span>
+                        <span>Produk: <strong>RM${totalPrice.toFixed(2)}</strong></span>
+                    </div>
+                    ${coolerPrice > 0 ? `
+                    <div class="flex justify-between items-center text-xs text-stone-600 font-medium">
+                        <span>Cooler Box (${COOLER_BOX_OPTIONS[customerState.coolerBox].label})</span>
+                        <span>+ RM${coolerPrice.toFixed(2)}</span>
+                    </div>` : ''}
+                    <div class="flex justify-between items-center text-sm pt-1 border-t border-stone-200/80">
+                        <span class="font-bold text-ink">Jumlah Anggaran</span>
+                        <strong id="checkout-footer-total" class="font-heading text-ink text-base">RM${grandTotal.toFixed(2)}</strong>
                     </div>
                     <p class="text-[11px] text-stone-500 italic">* Kos penghantaran (jika ada) akan disahkan di WhatsApp.</p>
                 </div>
@@ -1895,12 +2021,13 @@
 
         function updateCheckoutSummaryLine() {
             const { totalQty, totalPrice } = getCartTotals();
+            const grandTotal = totalPrice + getCoolerBoxPrice();
             const line = document.getElementById('checkout-summary-line');
             const fQty = document.getElementById('checkout-footer-qty');
             const fTotal = document.getElementById('checkout-footer-total');
             if (line) line.innerText = `${totalQty} batang • ${cart.length} perisa`;
             if (fQty) fQty.innerText = `Jumlah item: ${totalQty} batang`;
-            if (fTotal) fTotal.innerText = `RM${totalPrice.toFixed(2)}`;
+            if (fTotal) fTotal.innerText = `RM${grandTotal.toFixed(2)}`;
         }
 
         function updateCustomerField(field, value) {
@@ -1921,7 +2048,6 @@
             const isDelivery = type === 'Delivery';
             document.getElementById('pickup-info')?.classList.toggle('hidden', isDelivery);
             document.getElementById('delivery-info')?.classList.toggle('hidden', !isDelivery);
-            document.getElementById('field-kawasan')?.classList.toggle('hidden', !isDelivery);
             document.getElementById('field-alamat')?.classList.toggle('hidden', !isDelivery);
             document.getElementById('field-gps')?.classList.toggle('hidden', !isDelivery);
         }
@@ -1936,7 +2062,7 @@
 
             if (window.location.protocol === 'file:') {
                 if (errBox) {
-                    errBox.innerText = 'GPS tidak dapat diakses dari fail tempatan (file://). Upload website ke HTTPS (contoh GitHub Pages / Netlify) atau localhost untuk aktifkan fungsi GPS.';
+                    errBox.innerText = 'GPS tidak dapat diakses dari fail tempatan (file://). Upload website ke HTTPS (contoh Vercel / GitHub Pages) atau localhost untuk aktifkan fungsi GPS.';
                     errBox.classList.remove('hidden');
                 }
                 showToast('GPS perlukan HTTPS / hosting', 'info');
@@ -2025,7 +2151,7 @@
         }
 
         function validateCheckoutForm() {
-            clearFieldErrors(['customer-name', 'customer-phone', 'customer-kawasan', 'customer-alamat']);
+            clearFieldErrors(['customer-name', 'customer-phone', 'customer-alamat']);
             const name = customerState.name.trim();
             const phone = customerState.phone.trim();
             const isDelivery = customerState.orderType === 'Delivery';
@@ -2036,10 +2162,6 @@
             }
             if (!phone || phone.replace(/\D/g, '').length < 9) {
                 setFieldError('customer-phone', 'err-customer-phone', 'Sila masukkan no. telefon yang sah.');
-                return false;
-            }
-            if (isDelivery && !customerState.kawasan.trim()) {
-                setFieldError('customer-kawasan', 'err-customer-kawasan', 'Sila nyatakan kawasan penghantaran.');
                 return false;
             }
             if (isDelivery && !customerState.alamat.trim()) {
@@ -2062,15 +2184,21 @@
             });
 
             const { totalQty } = getCartTotals();
+            const cooler = COOLER_BOX_OPTIONS[customerState.coolerBox] || COOLER_BOX_OPTIONS.none;
+            const grandTotal = subtotal + cooler.price;
+
             message += `\nJumlah item: ${totalQty} batang`;
-            message += `\nJumlah produk: RM${subtotal.toFixed(2)}\n`;
+            message += `\nJumlah produk: RM${subtotal.toFixed(2)}`;
+            if (cooler.price > 0) {
+                message += `\nCooler Box: ${cooler.label} (${cooler.desc}) = RM${cooler.price.toFixed(2)}`;
+            }
+            message += `\nJumlah keseluruhan: RM${grandTotal.toFixed(2)}\n`;
             message += `\nNama: ${customerState.name.trim()}`;
             message += `\nNo. Telefon: ${customerState.phone.trim()}`;
             message += `\nJenis order: ${customerState.orderType}`;
             message += `\nBayaran pilihan: ${customerState.payment}`;
 
             if (customerState.orderType === 'Delivery') {
-                message += `\nKawasan: ${customerState.kawasan.trim()}`;
                 message += `\nAlamat: ${customerState.alamat.trim()}`;
                 if (customerState.locationPin && customerState.locationPin.mapsUrl) {
                     message += `\nPin Lokasi (GPS): ${customerState.locationPin.mapsUrl}`;
@@ -2107,6 +2235,8 @@
         }
 
         function finishAndClearCart() {
+            clearTimeout(confirmClearTimer);
+            confirmClearCart = false;
             cart = [];
             cartStep = 'items';
             saveCart();
@@ -2118,7 +2248,9 @@
 
         // Event / Kenduri Modal Logic
         function openEventModal() {
-            selectEventQty(selectedEventQtyValue);
+            const customInput = document.getElementById('event-custom-qty');
+            if (!isCustomEventQty && customInput) customInput.value = '';
+            syncEventQtyButtons();
             toggleEventConditionalFields();
             document.getElementById('event-modal').classList.remove('hidden');
             syncBodyScrollLock();
@@ -2129,16 +2261,37 @@
             syncBodyScrollLock();
         }
 
-        function selectEventQty(qtyLabel) {
-            selectedEventQtyValue = qtyLabel;
+        function syncEventQtyButtons() {
             document.querySelectorAll('.event-qty-btn').forEach(btn => {
-                const isActive = btn.dataset.eventQty === qtyLabel;
+                const isActive = !isCustomEventQty && btn.dataset.eventQty === selectedEventQtyValue;
                 btn.className = `event-qty-btn py-3 rounded-xl font-bold text-sm border transition-all active:scale-95 ${
                     isActive
                         ? 'bg-amber-400 text-ink border-amber-500 shadow-sm'
                         : 'bg-cream text-stone-700 border-stone-200 hover:bg-amber-50 hover:border-amber-300'
                 }`;
             });
+        }
+
+        function selectEventQty(qtyLabel) {
+            selectedEventQtyValue = qtyLabel;
+            isCustomEventQty = false;
+            const customInput = document.getElementById('event-custom-qty');
+            if (customInput) customInput.value = '';
+            syncEventQtyButtons();
+        }
+
+        function handleEventCustomQty(raw) {
+            const parsed = sanitizeQty(raw);
+            if (parsed && parsed > 0) {
+                selectedEventQtyValue = `${parsed} batang`;
+                isCustomEventQty = true;
+            } else {
+                isCustomEventQty = false;
+                if (!selectedEventQtyValue || selectedEventQtyValue.endsWith('batang')) {
+                    selectedEventQtyValue = '50';
+                }
+            }
+            syncEventQtyButtons();
         }
 
         function toggleEventConditionalFields() {
@@ -2184,9 +2337,10 @@
             const flavorNote = document.getElementById('event-flavor-note').value.trim();
             const location = document.getElementById('event-location').value.trim();
             const date = document.getElementById('event-date').value;
+            const qtyText = isCustomEventQty ? selectedEventQtyValue : `${selectedEventQtyValue} batang`;
 
             let msg = `Assalamualaikum Chubby Lolly 😊\n\nSaya nak buat tempahan untuk kenduri / event:\n\n`;
-            msg += `- Anggaran jumlah: ${selectedEventQtyValue} batang\n`;
+            msg += `- Anggaran jumlah: ${qtyText}\n`;
             msg += `- Pilihan perisa: ${flavor}${flavor === 'Perisa tertentu' && flavorNote ? ` (${flavorNote})` : ''}\n`;
             msg += `- Cara terima: ${method}${method === 'Delivery' && location ? ` (${location})` : ''}\n`;
             if (date) msg += `- Tarikh majlis: ${date}\n`;
